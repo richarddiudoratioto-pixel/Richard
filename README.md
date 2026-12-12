@@ -1,2 +1,0 @@
-# Richard
-richarddiudoratioto@gmail.com
